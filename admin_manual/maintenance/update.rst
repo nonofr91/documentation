@@ -20,6 +20,10 @@ and data, and it automates updating
    before every update. The built-in updater does not backup your database or data
    directory.
 
+.. note::
+   If you use OPcache preloading, restart PHP-FPM after the updater has replaced the files and before you continue with
+   the upgrade. See :ref:`opcache_preloading_label`.
+
 What does the updater do?
 -------------------------
 
